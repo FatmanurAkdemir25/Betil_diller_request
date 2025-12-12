@@ -51,3 +51,11 @@ Proje çalıştırıldığında aşağıdaki dosyalar oluşturulur:
 
 ![Çıktının Ekran Görüntüsü](<images/Ekran görüntüsü 2025-12-10 205737.png>)
 
+1) python3 -m src.main --fetch bu komut ile API’den (veya internet erişimi yoksa offline olarak) post verileri alınmış ve
+data/raw_posts.json dosyası başarıyla oluşturulmuştur.
+
+2) python3 -m src.main --generate komutu çalıştırılmış ve alınan post verilerinden sentetik log satırları üretilerek
+data/app.log dosyası oluşturulmuştur.
+
+3) python3 -m src.main --analyze omutu çalıştırılmış, log dosyası analiz edilmiş ve analiz sonuçları
+reports/summary.csv ve reports/summary.json dosyalarına yazılmıştır.
