@@ -44,3 +44,10 @@ Proje çalıştırıldığında aşağıdaki dosyalar oluşturulur:
     "top_error_messages": ["mesaj 1", "mesaj 2"]
 }
 
+
+## Ekran Görüntüleri
+
+![Klasör Yapısı Ekran Görüntüsü](<images/Ekran görüntüsü 2025-12-10 205908.png>)
+
+![Çıktının Ekran Görüntüsü](<images/Ekran görüntüsü 2025-12-10 205737.png>)
+
